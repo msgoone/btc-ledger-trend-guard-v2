@@ -1,3 +1,4 @@
+// BTC Ledger V2 — slow breadth trend (EMA-96, breadth >=2/3) + 6% trailing stop; dev score 1.0528.
 // BTC Ledger redo-v2 — "Slow breadth trend + wide trailing stop".
 //
 // A fresh build (no code shared with the v1 entry). The bot rides slow,
